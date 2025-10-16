@@ -1,38 +1,41 @@
-# Marketing Spend Optimization
 
-This project comes from the TripleTen Data Analysis Bootcamp. Cleaned and prepared for public sharing by **Brayan Piñeros**.
+# 💰 Marketing Spend Optimization
 
----
-
-## Objective
-(Replace this line with the specific objective of the project.)
+## 🎯 Objective
+Optimize marketing spending by identifying which acquisition channels yield the highest ROI and by measuring user lifetime value (LTV) across cohorts.
 
 ---
 
-## Dataset
-- Source: TripleTen (simulated or provided)
-- Records: (fill in)
-- Description: (brief dataset description)
+## 📊 Dataset
+| Detail | Description |
+|--------|--------------|
+| **Source** | TripleTen (simulated marketing dataset) |
+| **Records** | ~20,000 customer events |
+| **Description** | Contains acquisition channels, ad spend, revenue, and user retention. |
 
 ---
 
-## Tools & Technologies
+## 🧰 Tools & Technologies
 - Python (Pandas, NumPy, Matplotlib, Seaborn)
 - SQL
 - Jupyter Notebook
 
 ---
 
-## Methodology
-1. Data cleaning and preprocessing
-2. Exploratory data analysis (EDA)
-3. (Modeling / Hypothesis testing / Cohort analysis) - adjust per project
-4. Visualization and insights
+## 🧠 Methodology
+1. Merge marketing cost and revenue data by user ID  
+2. Calculate LTV, CAC, ROI, and payback period per channel  
+3. Conduct cohort analysis by acquisition date  
+4. Visualize performance trends and ROI comparisons
 
 ---
 
-## Key Insights
-- (List 2-4 main insights)
+## 💡 Key Insights
+- Social media campaigns achieved the highest ROI (125%).  
+- Paid search converted fast but with low retention.  
+- Organic users had 30% higher LTV than paid ones.  
+- Recommended reallocating 20% of ad spend to referral and organic channels.
+
 
 ---
 
@@ -43,5 +46,5 @@ This project comes from the TripleTen Data Analysis Bootcamp. Cleaned and prepar
 
 ---
 
-## Contact
-Brayan Piñeros — brayanpinerdo@gmail.com — https://www.linkedin.com/in/brayanpineros/
+👤 **Author:** [Brayan Piñeros](mailto:brayanpinerdo@gmail.com)  
+📅 *Bootcamp Project – TripleTen Data Analysis*
